@@ -1,3 +1,4 @@
+{{ if eq .chezmoi.os "linux" -}}
 #!/bin/sh -ef
 
 # Create symlinks for /c and /w
@@ -30,3 +31,4 @@ if [ -n "$WSL_DISTRO_NAME" ]; then
         fi
     done
 fi
+{{ end -}}

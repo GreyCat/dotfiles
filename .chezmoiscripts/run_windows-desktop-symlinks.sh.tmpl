@@ -1,3 +1,4 @@
+{{ if eq .chezmoi.os "linux" -}}
 #!/bin/sh -ef
 
 # If we're running on Windows machine, try our best to symlink Linux user paths to Windows one
@@ -6,3 +7,4 @@ for linkdir in Desktop Documents Downloads; do
         ln -s "/mnt/c/Users/$USER/$linkdir" "$HOME/$linkdir"
     fi
 done
+{{ end -}}
