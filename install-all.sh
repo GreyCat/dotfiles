@@ -22,4 +22,6 @@ gpgkey=file:///etc/pki/rpm-gpg/RPM-GPG-KEY-azurelinux-$releasever-$basearch
 includepkgs=fish
 EOF
     sudo dnf install -y fish
+
+    sudo chsh -s /usr/bin/fish "$USER"
 fi
